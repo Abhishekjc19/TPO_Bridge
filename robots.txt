@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://www.tpobridge.com/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+
+# Disallow search results
+Disallow: /search?
+Disallow: /*?search=
+
+# Allow specific static assets
+Allow: /styles.css
+Allow: /script.js
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.svg$
+Allow: /*.webp$
+
+# Crawl delay (optional)
+Crawl-delay: 0.5
